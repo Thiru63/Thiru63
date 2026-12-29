@@ -19,7 +19,7 @@ Visit my portfolio: [thiru63.github.io](https://thiru63.github.io/)
 
 | Project | Description | Technology |
 | --- | --- | --- |
-| [HoHo Tenant](https://github.com/Thiru63/Hoho) | Tenant mobile application for dues, complaints, notice periods, and onboarding | Kotlin, Jetpack Compose, Firebase |
+| [Tenant Manager](https://github.com/Thiru63/Hoho) | Tenant mobile application for dues, complaints, notice periods, and onboarding | Kotlin, Jetpack Compose, Firebase |
 | [Book Manager Platform](https://github.com/Thiru63/Book-Manager-Platform) | Full-stack library management platform with an AI-powered reading assistant | TypeScript, Full Stack |
 | [Sports Travel Platform](https://github.com/Thiru63/Sports-Travel-Platform) | Sports package marketplace with trip planning and lead management | JavaScript, Full Stack |
 | [Omnify Event Management UI](https://github.com/Thiru63/Omnify-Event-Management-App-UI) | Event creation and attendee registration interface | TypeScript |
